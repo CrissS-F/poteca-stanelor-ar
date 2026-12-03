@@ -9,9 +9,9 @@
 Fotografiile sunt decupate din captura furnizată și au rezoluție mică. Înlocuiește-le cu originale când sunt disponibile. Decupajele sunt extrase din PDF-ul furnizat; centrele sunt aproximative. Fișierul .mind nu este inclus. Prototipul nu a fost testat pe telefoane. Fotografia apare în panoul de sus, iar inelul este ancorat în centrul decupajului. Necesită internet și permisiune pentru cameră. Verifică drepturile de publicare ale hărții și fotografiilor.
 
 Fișier	Fotografia corespunzătoare
-s01.jpg	Stâna Luncile Prigoanei
-s02.jpg	Stâna Prisaca
-s03.jpg	Stâna La Aurelia
-s04.jpg	Stâna Aușel
-s05.jpg	Stâna Puru II – Izvor
-s06.jpg	Stâna Puru I – Plai
+- s01.jpg	Stâna Luncile Prigoanei
+- s02.jpg	Stâna Prisaca
+- s03.jpg	Stâna La Aurelia
+- s04.jpg	Stâna Aușel
+- s05.jpg	Stâna Puru II – Izvor
+- s06.jpg	Stâna Puru I – Plai
