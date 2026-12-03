@@ -1,0 +1,32 @@
+[
+  {
+    "nume": "Stâna Luncile Prigoanei",
+    "descriere": "Carou D3",
+    "foto": "fotografii/s01.jpg"
+  },
+  {
+    "nume": "Stâna Prisaca",
+    "descriere": "Carou D2",
+    "foto": "fotografii/s02.jpg"
+  },
+  {
+    "nume": "Stâna La Aurelia",
+    "descriere": "Carou C3",
+    "foto": "fotografii/s03.jpg"
+  },
+  {
+    "nume": "Stâna Aușel",
+    "descriere": "Carou B5",
+    "foto": "fotografii/s04.jpg"
+  },
+  {
+    "nume": "Stâna Puru II – Izvor",
+    "descriere": "Carou B4–C4",
+    "foto": "fotografii/s05.jpg"
+  },
+  {
+    "nume": "Stâna Puru I – Plai",
+    "descriere": "Carou C4",
+    "foto": "fotografii/s06.jpg"
+  }
+]
